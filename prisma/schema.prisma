@@ -1,0 +1,65 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model ChatSession {
+  id             String        @id @default(cuid())
+  title          String        @default("New chat")
+  model          String        @default("gpt-4")
+  temperature    Float         @default(0.7)
+  topP           Float         @default(0.9)
+  systemPromptId String?
+  systemPrompt   SystemPrompt? @relation(fields: [systemPromptId], references: [id], onDelete: SetNull)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  messages       Message[]
+
+  @@index([updatedAt])
+}
+
+model Message {
+  id         String      @id @default(cuid())
+  sessionId  String
+  session    ChatSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  role       Role
+  content    String
+  /// Name of the attached file. The file itself is never uploaded.
+  fileName   String?
+  /// Recipe an assistant answer was about, so follow-up questions have context.
+  recipeSlug String?
+  createdAt  DateTime    @default(now())
+
+  @@index([sessionId, createdAt])
+}
+
+enum Role {
+  user
+  assistant
+}
+
+model SystemPrompt {
+  id        String        @id @default(cuid())
+  name      String        @unique
+  content   String
+  createdAt DateTime      @default(now())
+  sessions  ChatSession[]
+}
+
+model Recipe {
+  slug        String @id
+  name        String
+  game        String
+  method      String
+  minutes     Int
+  servings    Int
+  difficulty  String
+  /// [{ "qty": 800, "unit": "g", "item": "moose shoulder" }]
+  ingredients Json
+  steps       Json
+  tip         String
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "slug": "moose-stew",
+    "name": "Slow-braised moose stew",
+    "game": "moose",
+    "method": "braise",
+    "minutes": 180,
+    "servings": 6,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 1200,
+        "unit": "g",
+        "item": "moose shoulder, cubed"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "onions, sliced"
+      },
+      {
+        "qty": 3,
+        "unit": "",
+        "item": "carrots, in chunks"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "item": "celeriac, cubed"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "tomato paste"
+      },
+      {
+        "qty": 500,
+        "unit": "ml",
+        "item": "game or beef stock"
+      },
+      {
+        "qty": 250,
+        "unit": "ml",
+        "item": "dark beer"
+      },
+      {
+        "qty": 6,
+        "unit": "",
+        "item": "juniper berries, crushed"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "bay leaves"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "butter"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Pat the meat dry, season it and brown it in butter in small batches.",
+      "Soften the onions in the same pot, then stir in the tomato paste for one minute.",
+      "Add the beer, stock, juniper and bay leaves, and return the meat to the pot.",
+      "Cover and simmer very gently for about 2 hours.",
+      "Add the carrots and celeriac and cook for 40 minutes more, until the meat falls apart.",
+      "Remove the bay leaves, taste and season."
+    ],
+    "tip": "The stew tastes better the next day, so it is a good dish to make ahead."
+  },
+  {
+    "slug": "moose-meatballs",
+    "name": "Moose meatballs in cream sauce",
+    "game": "moose",
+    "method": "fry",
+    "minutes": 45,
+    "servings": 4,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 600,
+        "unit": "g",
+        "item": "minced moose"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "item": "minced pork"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "onion, finely chopped"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "egg"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "item": "breadcrumbs"
+      },
+      {
+        "qty": 100,
+        "unit": "ml",
+        "item": "milk"
+      },
+      {
+        "qty": 300,
+        "unit": "ml",
+        "item": "cooking cream"
+      },
+      {
+        "qty": 2,
+        "unit": "tsp",
+        "item": "mustard"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "butter"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt, black pepper and allspice"
+      }
+    ],
+    "steps": [
+      "Soak the breadcrumbs in the milk for 5 minutes.",
+      "Mix in the minced meat, onion, egg and seasoning, and shape into small balls.",
+      "Brown the meatballs in butter on all sides.",
+      "Pour in the cream and mustard and simmer for about 10 minutes.",
+      "Check that the centre of the largest meatball has reached 71 °C."
+    ],
+    "tip": "Minced pork adds the fat that lean moose is missing."
+  },
+  {
+    "slug": "roe-deer-loin",
+    "name": "Pan-roasted roe deer loin with berry sauce",
+    "game": "roe deer",
+    "method": "roast",
+    "minutes": 40,
+    "servings": 4,
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "qty": 700,
+        "unit": "g",
+        "item": "roe deer loin, trimmed"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "butter"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "oil"
+      },
+      {
+        "qty": 3,
+        "unit": "sprigs",
+        "item": "thyme"
+      },
+      {
+        "qty": 2,
+        "unit": "cloves",
+        "item": "garlic"
+      },
+      {
+        "qty": 200,
+        "unit": "ml",
+        "item": "game stock"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "item": "lingonberries or blackcurrants"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Take the meat out of the fridge 30 minutes before cooking and season it.",
+      "Heat the oven to 160 °C. Sear the loin in oil on all sides over high heat.",
+      "Add the butter, thyme and garlic and baste the meat.",
+      "Finish in the oven until the thickest part reaches 71 °C, then rest it for 10 minutes.",
+      "Boil the stock, berries and honey in the same pan until glossy, and serve with the sliced loin."
+    ],
+    "tip": "Loin is very lean. Take it out as soon as it reaches temperature, because it dries out quickly."
+  },
+  {
+    "slug": "roe-deer-ragu",
+    "name": "Roe deer ragù with pasta",
+    "game": "roe deer",
+    "method": "braise",
+    "minutes": 120,
+    "servings": 4,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 600,
+        "unit": "g",
+        "item": "minced or finely diced roe deer"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "onion"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "carrot"
+      },
+      {
+        "qty": 1,
+        "unit": "stalk",
+        "item": "celery"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "item": "canned tomatoes"
+      },
+      {
+        "qty": 150,
+        "unit": "ml",
+        "item": "red wine"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": 1,
+        "unit": "sprig",
+        "item": "rosemary"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "item": "pappardelle or tagliatelle"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt, black pepper and grated hard cheese"
+      }
+    ],
+    "steps": [
+      "Chop the onion, carrot and celery finely and soften them in the oil.",
+      "Add the meat and brown it well.",
+      "Pour in the wine and let it reduce by half.",
+      "Add the tomatoes and rosemary, cover and simmer for 90 minutes.",
+      "Cook the pasta and toss it with the ragù. Serve with cheese."
+    ],
+    "tip": "The ragù freezes well, so make a double batch."
+  },
+  {
+    "slug": "wild-boar-goulash",
+    "name": "Wild boar goulash",
+    "game": "wild boar",
+    "method": "braise",
+    "minutes": 150,
+    "servings": 6,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 1200,
+        "unit": "g",
+        "item": "wild boar shoulder, cubed"
+      },
+      {
+        "qty": 4,
+        "unit": "",
+        "item": "onions, sliced"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "red peppers, sliced"
+      },
+      {
+        "qty": 3,
+        "unit": "tbsp",
+        "item": "sweet paprika"
+      },
+      {
+        "qty": 1,
+        "unit": "tsp",
+        "item": "caraway seeds"
+      },
+      {
+        "qty": 2,
+        "unit": "cloves",
+        "item": "garlic"
+      },
+      {
+        "qty": 700,
+        "unit": "ml",
+        "item": "stock"
+      },
+      {
+        "qty": 3,
+        "unit": "tbsp",
+        "item": "oil"
+      },
+      {
+        "qty": 800,
+        "unit": "g",
+        "item": "potatoes, cubed"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and sour cream to serve"
+      }
+    ],
+    "steps": [
+      "Fry the onions in oil slowly until golden, about 15 minutes.",
+      "Take the pot off the heat and stir in the paprika, caraway and garlic.",
+      "Add the meat, salt and stock, and simmer covered for 90 minutes.",
+      "Add the potatoes and peppers and cook for 30 minutes more.",
+      "Serve with sour cream."
+    ],
+    "tip": "Add the paprika off the heat, because it burns easily and turns bitter."
+  },
+  {
+    "slug": "wild-boar-ribs",
+    "name": "Oven-baked wild boar ribs",
+    "game": "wild boar",
+    "method": "roast",
+    "minutes": 165,
+    "servings": 4,
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "qty": 1500,
+        "unit": "g",
+        "item": "wild boar ribs"
+      },
+      {
+        "qty": 3,
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": 3,
+        "unit": "tbsp",
+        "item": "soy sauce"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "tomato paste"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "apple cider vinegar"
+      },
+      {
+        "qty": 2,
+        "unit": "cloves",
+        "item": "garlic, grated"
+      },
+      {
+        "qty": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 150 °C. Season the ribs and wrap them tightly in foil.",
+      "Bake for 2 hours, until the meat is tender.",
+      "Mix the remaining ingredients into a glaze.",
+      "Unwrap the ribs, brush with glaze and bake at 200 °C for 20 minutes, brushing once more."
+    ],
+    "tip": "Save the juices from the foil and stir them into the glaze."
+  },
+  {
+    "slug": "red-deer-steak",
+    "name": "Red deer steaks with mushroom butter",
+    "game": "red deer",
+    "method": "fry",
+    "minutes": 30,
+    "servings": 2,
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "item": "red deer steaks"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "item": "mushrooms, sliced"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "item": "butter"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "shallot, chopped"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "chopped parsley"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "oil"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Season the steaks and let them come to room temperature.",
+      "Fry the mushrooms and shallot in half of the butter until golden, then add the parsley.",
+      "Fry the steaks in oil over high heat, then lower the heat and cook to 71 °C in the centre.",
+      "Rest the steaks for 5 minutes and top with the mushrooms and remaining butter."
+    ],
+    "tip": "Slice across the grain, so that the steak feels tender."
+  },
+  {
+    "slug": "venison-burger",
+    "name": "Venison burgers with pickled onion",
+    "game": "red deer",
+    "method": "grill",
+    "minutes": 35,
+    "servings": 4,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 600,
+        "unit": "g",
+        "item": "minced venison"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "item": "minced pork belly or bacon"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "red onion, thinly sliced"
+      },
+      {
+        "qty": 4,
+        "unit": "tbsp",
+        "item": "vinegar"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "sugar"
+      },
+      {
+        "qty": 4,
+        "unit": "",
+        "item": "burger buns"
+      },
+      {
+        "qty": 4,
+        "unit": "slices",
+        "item": "cheese"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "lettuce, mustard, salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Mix the onion with the vinegar, sugar and a pinch of salt, and leave it to pickle.",
+      "Mix the minced meats and shape four patties without pressing too hard.",
+      "Salt the patties and grill or fry them until the centre reaches 71 °C.",
+      "Melt the cheese on top for the last minute.",
+      "Toast the buns and build the burgers with the pickled onion."
+    ],
+    "tip": "Salt the patties just before cooking, because salted mince turns firm."
+  },
+  {
+    "slug": "wild-duck-breast",
+    "name": "Crispy wild duck breast with orange",
+    "game": "wild duck",
+    "method": "fry",
+    "minutes": 35,
+    "servings": 2,
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "wild duck breasts, skin on"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "orange, juice and zest"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": 100,
+        "unit": "ml",
+        "item": "poultry stock"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "butter"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Score the skin and season the breasts.",
+      "Start skin side down in a cold pan and render the fat over medium heat for 6 to 8 minutes.",
+      "Turn the breasts and cook until the centre reaches 74 °C, then rest them for 5 minutes.",
+      "Boil the orange juice, zest, honey and stock until syrupy, and whisk in the butter.",
+      "Slice the duck and spoon over the sauce."
+    ],
+    "tip": "Wild duck has less fat than farmed duck, so keep the heat moderate."
+  },
+  {
+    "slug": "pheasant-casserole",
+    "name": "Pheasant casserole with cider and apples",
+    "game": "pheasant",
+    "method": "braise",
+    "minutes": 90,
+    "servings": 4,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "pheasant, jointed"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "item": "smoked bacon, diced"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "apples, in wedges"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "leek, sliced"
+      },
+      {
+        "qty": 400,
+        "unit": "ml",
+        "item": "dry cider"
+      },
+      {
+        "qty": 150,
+        "unit": "ml",
+        "item": "cooking cream"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "flour"
+      },
+      {
+        "qty": 2,
+        "unit": "sprigs",
+        "item": "thyme"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Fry the bacon until crisp, and lift it out.",
+      "Season the pheasant and brown it in the bacon fat.",
+      "Add the leek and flour and stir for one minute.",
+      "Pour in the cider, add the thyme, and simmer covered for 50 minutes.",
+      "Add the apples, cream and bacon and cook for 10 minutes more. The thickest part must reach 74 °C."
+    ],
+    "tip": "Moist cooking suits pheasant, because roasted breast meat dries out quickly."
+  },
+  {
+    "slug": "hare-stew",
+    "name": "Hare in red wine",
+    "game": "hare",
+    "method": "braise",
+    "minutes": 180,
+    "servings": 4,
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "hare, jointed"
+      },
+      {
+        "qty": 500,
+        "unit": "ml",
+        "item": "red wine"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "item": "smoked bacon"
+      },
+      {
+        "qty": 12,
+        "unit": "",
+        "item": "shallots, peeled"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "carrots, sliced"
+      },
+      {
+        "qty": 250,
+        "unit": "g",
+        "item": "mushrooms"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "flour"
+      },
+      {
+        "qty": 4,
+        "unit": "",
+        "item": "juniper berries"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "bay leaf"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt and black pepper"
+      }
+    ],
+    "steps": [
+      "Marinate the hare in the wine with juniper and bay leaf in the fridge overnight.",
+      "Dry the meat, keep the marinade, and brown the pieces with the bacon.",
+      "Dust with flour, pour in the marinade and bring it to a full boil.",
+      "Add the shallots and carrots and simmer covered for about 2 hours.",
+      "Add the mushrooms for the last 20 minutes and season."
+    ],
+    "tip": "The cooking time does not include marinating overnight."
+  },
+  {
+    "slug": "game-soup",
+    "name": "Hunter's soup with barley",
+    "game": "moose",
+    "method": "soup",
+    "minutes": 120,
+    "servings": 6,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 600,
+        "unit": "g",
+        "item": "moose or venison, diced"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "item": "pearl barley"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "onion"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "carrots"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "item": "potatoes"
+      },
+      {
+        "qty": 200,
+        "unit": "g",
+        "item": "mushrooms"
+      },
+      {
+        "qty": 2000,
+        "unit": "ml",
+        "item": "stock"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "bay leaf"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "oil"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt, black pepper and dill"
+      }
+    ],
+    "steps": [
+      "Brown the meat in oil and add the chopped onion.",
+      "Add the stock, bay leaf and barley, and simmer for 60 minutes.",
+      "Add the carrots and potatoes and cook for 20 minutes.",
+      "Fry the mushrooms separately and add them to the soup.",
+      "Season and finish with dill."
+    ],
+    "tip": "Barley keeps swelling, so add some stock when you reheat the soup."
+  },
+  {
+    "slug": "moose-roast",
+    "name": "Moose roast with juniper crust",
+    "game": "moose",
+    "method": "roast",
+    "minutes": 120,
+    "servings": 6,
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "qty": 1500,
+        "unit": "g",
+        "item": "moose topside roast"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "juniper berries, crushed"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "coarse black pepper"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "mustard"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "oil"
+      },
+      {
+        "qty": 3,
+        "unit": "",
+        "item": "onions, quartered"
+      },
+      {
+        "qty": 300,
+        "unit": "ml",
+        "item": "game stock"
+      },
+      {
+        "qty": 200,
+        "unit": "ml",
+        "item": "cooking cream"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 140 °C. Salt the roast and sear it in oil on all sides.",
+      "Brush with mustard and press on the juniper and pepper.",
+      "Place it on the onions, pour the stock around it and roast until the centre reaches 71 °C.",
+      "Rest the roast for 15 minutes.",
+      "Strain the juices, add the cream and boil into a sauce."
+    ],
+    "tip": "Use a probe thermometer. Roasting time depends on the thickness of the meat, not only on its weight."
+  },
+  {
+    "slug": "wild-boar-tacos",
+    "name": "Pulled wild boar tacos",
+    "game": "wild boar",
+    "method": "braise",
+    "minutes": 210,
+    "servings": 6,
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "qty": 1500,
+        "unit": "g",
+        "item": "wild boar shoulder"
+      },
+      {
+        "qty": 2,
+        "unit": "tsp",
+        "item": "cumin"
+      },
+      {
+        "qty": 2,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": 1,
+        "unit": "tsp",
+        "item": "chili flakes"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "orange, juiced"
+      },
+      {
+        "qty": 300,
+        "unit": "ml",
+        "item": "stock"
+      },
+      {
+        "qty": 12,
+        "unit": "",
+        "item": "small tortillas"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "item": "red cabbage, shredded"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "limes"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "item": "salt, coriander and sour cream"
+      }
+    ],
+    "steps": [
+      "Rub the meat with the spices and salt.",
+      "Put it in a lidded pot with the orange juice and stock, and cook in the oven at 150 °C for 3 hours.",
+      "Pull the meat apart with two forks and mix it with the juices.",
+      "Toss the cabbage with lime juice and salt.",
+      "Serve in warm tortillas with the cabbage and sour cream."
+    ],
+    "tip": "Fry the pulled meat briefly in a hot pan for crisp edges."
+  }
+]
