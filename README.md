@@ -1,6 +1,7 @@
 # Hunt&Cook recipe assistant
 
 A chat web app that suggests game meat recipes, shopping lists and safe cooking temperatures.
+Try it at https://huntcook-assistant-production.up.railway.app.
 It was built with Claude Code for the course MMT5790 Tarkvaratehnoloogiad at TalTech.
 
 **The AI is simulated.** No language model is called. The answers are put together from a small
