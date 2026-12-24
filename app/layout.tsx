@@ -12,7 +12,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geist.variable} antialiased`}>
-      <body className="flex h-dvh flex-col">{children}</body>
+      <body className="flex h-dvh flex-col">
+        {children}
+        <footer className="shrink-0 border-t border-border bg-card px-4 py-1.5 text-center text-xs text-muted-foreground">
+          © 2026 Hunt&amp;Cook. Built with Claude Code
+        </footer>
+      </body>
     </html>
   );
 }
