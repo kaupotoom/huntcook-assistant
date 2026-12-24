@@ -31,7 +31,9 @@ export function Composer({
     const element = area.current;
     if (!element) return;
     element.style.height = "auto";
-    element.style.height = `${Math.min(element.scrollHeight, 200)}px`;
+    // scrollHeight leaves out the border. Without it a scrollbar would appear.
+    const border = element.offsetHeight - element.clientHeight;
+    element.style.height = `${Math.min(element.scrollHeight + border, 200)}px`;
   }, [text]);
 
   function onKeyDown(event: KeyboardEvent) {
